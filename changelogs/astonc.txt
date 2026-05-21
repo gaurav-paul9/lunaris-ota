@@ -1,6 +1,11 @@
 Changelog
 =========
 
+21/05/2026
+---------------
+-Updated blobs/firmware from COS 16.0.5.701(EX01)
+-Source Upstream
+
 05/05/2026
 ---------------
 -Enabled OTA Updates (will be pushed from next update)
