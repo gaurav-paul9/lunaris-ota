@@ -2,7 +2,7 @@
 
 ## Requirements
 
-1. Device with OxygenOS(12R)/ColourOS(Ace3) version 16.0.5.701 or higher
+1. Device with OxygenOS(12R)/ColourOS(Ace3) version 16.0.5.702 or higher
 
 2. Install the current build again using local install to ensure both slots have the same firmware
 

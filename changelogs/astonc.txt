@@ -1,6 +1,15 @@
 Changelog
 =========
 
+15/07/2026
+---------------
+-Added LTPO display support
+-Added OnePlus Settings (HBM, Bypass Charging, PWM, Alert Slider Custamisations)
+-Added New Gamebar in OnePlus Settings
+-Fixed idle drain
+-Added IR Remote App from stock OOS
+-Source Upstream
+
 04/07/2026
 ---------------
 -Added OnePlus Camera and Gallery app suppprt
