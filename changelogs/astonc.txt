@@ -1,6 +1,12 @@
 Changelog
 =========
 
+19/08/2026
+---------------
+-Added Low Brightness AOD toggle in OPlus Settings
+-Fixed OOS Camera crash above 10x zoom
+-Source Upstream 
+
 15/07/2026
 ---------------
 -Added LTPO display support
