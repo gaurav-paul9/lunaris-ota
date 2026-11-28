@@ -1,5 +1,10 @@
 Changelog
 =========
+28/11/2026
+---------------
+-Fixed current values for PowerInsight while charging/discharging
+-Source Upstream
+
 01/11/2026
 ---------------
 -Updated blobs/firmware from COS 16.0.5.1301(EX01)
