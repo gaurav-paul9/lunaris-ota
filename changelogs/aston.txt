@@ -1,5 +1,11 @@
 Changelog
 =========
+13/12/2026
+--------------
+-Updated blobs/firmware from COS 17.0.1.200
+-Updated stock camera and gallery app from COS 17.0.1.200
+-Source Upstream to 3.14
+
 28/11/2026
 ---------------
 -Fixed current values for PowerInsight while charging/discharging
